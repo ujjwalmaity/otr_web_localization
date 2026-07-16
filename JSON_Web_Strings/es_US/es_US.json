@@ -4,7 +4,6 @@
   "LOGIN": "Iniciar sesión",
   "CONTACT_COUNTRY": "País",
   "USERNAME_OR_EMAIL": "Nombre de usuario o dirección de correo electrónico",
-  "SIGN_IN": "Iniciar sesión",
   "FORGET_YOUR_USERNAME_OR_PASSWORD_": "¿Olvidó su contraseña?",
   "CREATE_AN_ACCOUNT": "Crear una cuenta",
   "LOGIN_FAILED_ACCOUNT_NOT_FOUND_OR_NOT_CONFIGURED": "Error al iniciar sesión. La cuenta no está configurada para {{applicationdisplayname}}.",
