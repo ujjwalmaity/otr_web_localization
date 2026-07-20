@@ -1,11 +1,12 @@
 {
-  "SUMMARY_REPORT_DEEP_LINK_EMAIL_BODY": "También puede <a href='%1$s'>hacer clic aquí</a> para generar un informe en la aplicación móvil Web-GT<sup>®</sup>.",
-  "SIGN_UP": "Registrarse",
-  "LOGIN": "Iniciar sesión",
-  "CONTACT_COUNTRY": "País",
-  "USERNAME_OR_EMAIL": "Nombre de usuario o dirección de correo electrónico",
-  "FORGET_YOUR_USERNAME_OR_PASSWORD_": "¿Olvidó su contraseña?",
-  "CREATE_AN_ACCOUNT": "Crear una cuenta",
-  "LOGIN_FAILED_ACCOUNT_NOT_FOUND_OR_NOT_CONFIGURED": "Error al iniciar sesión. La cuenta no está configurada para {{applicationdisplayname}}.",
-  "PATIENT_MGMT_AVG_GLUCOSE": "Glucosa promedio (%1$s)"
+    "SUMMARY_REPORT_DEEP_LINK_EMAIL_BODY": "También puede <a href='%1$s'>hacer clic aquí</a> para generar un informe en la aplicación móvil Web-GT<sup>®</sup>.",
+    "SIGN_UP": "Registrarse",
+    "LOGIN": "Iniciar sesión",
+    "CONTACT_COUNTRY": "País",
+    "USERNAME_OR_EMAIL": "Nombre de usuario o dirección de correo electrónico",
+    "FORGET_YOUR_USERNAME_OR_PASSWORD_": "¿Olvidó su contraseña?",
+    "CREATE_AN_ACCOUNT": "Crear una cuenta",
+    "LOGIN_FAILED_ACCOUNT_NOT_FOUND_OR_NOT_CONFIGURED": "Error al iniciar sesión. La cuenta no está configurada para {{applicationdisplayname}}.",
+    "PATIENT_MGMT_AVG_GLUCOSE": "Glucosa promedio (%1$s)",
+    "SIGN_IN": "Iniciar sesión"
 }
